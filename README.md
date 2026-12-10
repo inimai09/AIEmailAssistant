@@ -1,3 +1,4 @@
+[![AI Email Assistant CI](https://github.com/inimai09/AIEmailAssistant/actions/workflows/ci.yml/badge.svg)](https://github.com/inimai09/AIEmailAssistant/actions/workflows/ci.yml)
 # AI Email Assistant
 
 A Gmail Chrome extension built with **Java, Spring Boot, and JavaScript** that helps you generate, refine, and personalize email replies without leaving Gmail. Choose a tone, add custom instructions, edit the draft, and insert it into Gmail.
